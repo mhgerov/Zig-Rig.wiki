@@ -16,7 +16,7 @@ Zig-Rig is a simple, easy-to-use online planning tool for calculating electrical
 
 ## Project Roadmap
 
-![Schedule](https://github.com/mhgerov/Zig-Rig/blob/master/docs/images/project-schedule.png)
+![Schedule](https://github.com/mhgerov/Zig-Rig/blob/master/docs/images/project-schedule2.png)
 
 ## Project Management
 [See Github Projects](https://github.com/mhgerov/Zig-Rig/projects/1)
