@@ -12,5 +12,8 @@
   _id: Objectid(AAAA),
   user: Objectid(<ref to user>)
   generator: {
+	  output: "208/120V 4-wire 3-phase",
+		capacity: 2500,
+	}
 }
 ```
