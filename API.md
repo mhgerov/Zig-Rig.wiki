@@ -32,17 +32,17 @@
 ```javascript
 {
   projects: [
-	  {
-			_id: "Objectid(fwoeihis38)",
-		  name: "Project 1",
-		},{
-			_id: "Objectid(twoelhiq38)",
-		  name: "Project 2",
-		},{
-			_id: "Objectid(twoelhiq438)",
-		  name: "Project 3",
-		}
-	]
+    {
+      _id: "Objectid(fwoeihis38)",
+      name: "Project 1",
+    },{
+      _id: "Objectid(twoelhiq38)",
+      name: "Project 2",
+    },{
+      _id: "Objectid(twoelhiq438)",
+      name: "Project 3",
+     }
+  ]
 }
 ```
 
@@ -66,17 +66,17 @@ Save new project
 {
   templates: [
 	  {
-      _id: Objectid(AAAA),
+      _id: "Objectid(AAAA)",
       name: "Kitchen Trailer",
       voltage: 208,
-			current: 50,
+      current: 50,
     },{
-      _id: Objectid(AAAA),
+      _id: "Objectid(AAAA)",
       name: "Anterior Lights",
       voltage: 208,
-			current: 15,
-		}
-	]
+      current: 15,
+    }
+  ]
 }
 ``` 
 
