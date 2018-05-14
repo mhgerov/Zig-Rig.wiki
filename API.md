@@ -14,7 +14,11 @@
   password: "it0uch3ddabo@t",
 }
 ```
-* response: 200
+* response: `{redirect:"/home"}`
+
+### POST /api/logout
+* request: none
+* response: `{redirect:"/"}`
 
 ### POST /api/signup
 * request:
@@ -59,7 +63,7 @@ Save new project
 * request: project object (changed attributes only)
 * response: 200
 
-### GET /api/template/
+### GET /api/template
 * request: none
 * response:
 ```javascript
@@ -79,5 +83,16 @@ Save new project
   ]
 }
 ``` 
+
+### POST /api/template
+* request: template object
+* response: 200
+Create new template object
+
+### POST /api/template/:id
+* request: template object (changed attributes only)
+* response: 200
+
+
 
 
