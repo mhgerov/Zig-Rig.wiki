@@ -38,5 +38,6 @@
   user: Objectid(<ref to user>),
   name: "Kitchen Trailer",
   voltage: 208,
+  current: 20,
 }
 ```
