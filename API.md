@@ -1,10 +1,12 @@
 ### GET /
 * request: none
 * response: landing page
+* function: Displays landing page
 
 ### GET /home
 * request: none
 * response: dashboard page
+* function: Displays dashboard page
 
 ### POST /api/login
 * request:
@@ -15,10 +17,12 @@
 }
 ```
 * response: `{redirect:"/home"}`
+* function: Logs user in and creates authentication token
 
 ### POST /api/logout
 * request: none
 * response: `{redirect:"/"}`
+* function: Logs out and destroys authentication token
 
 ### POST /api/signup
 * request:
@@ -29,6 +33,7 @@
 }
 ```
 * response: 200
+* function: creates new user account, then logs into dashboard page
 
 ### GET /api/project
 * request: none
@@ -49,19 +54,22 @@
   ]
 }
 ```
+* function: returns list of projects associated with user to open/delete
 
 ### POST /api/project
 * request: project object
 * response: 200
-Save new project
+* function: Save new project
 
 ### GET /api/project/:id
 * request: none
 * response: project object
+* function: opens previously saved project
 
 ### POST /api/project/:id
 * request: project object (changed attributes only)
 * response: 200
+* function: saves modifications of open project
 
 ### GET /api/template
 * request: none
@@ -83,15 +91,17 @@ Save new project
   ]
 }
 ``` 
+* function: Retrieves user's saved load templates
 
 ### POST /api/template
 * request: template object
 * response: 200
-Create new template object
+* function: Create new template object
 
 ### POST /api/template/:id
 * request: template object (changed attributes only)
 * response: 200
+* function: save edits to already created load templates
 
 
 
