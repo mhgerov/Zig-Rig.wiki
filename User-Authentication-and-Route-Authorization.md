@@ -11,5 +11,5 @@ In general the authentication will wrap the entire App and be used to gain acces
 
 https://aws.github.io/aws-amplify/media/authentication_guide
 
-Requirements
+### Requirements
 Create an AWS account.
