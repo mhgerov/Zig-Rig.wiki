@@ -71,6 +71,11 @@
 * response: 200
 * function: saves modifications of open project
 
+### DELETE /api/project/:id
+* request: none
+* response: 200
+* function: deletes entire project
+
 ### GET /api/template
 * request: none
 * response:
