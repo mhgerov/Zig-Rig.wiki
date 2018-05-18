@@ -10,7 +10,8 @@
 ```javascript
 {
   _id: Objectid(AAAA),
-  user: Objectid(<ref to user>)
+  name: "Scene 5 Film Shoot",
+  user: Objectid(<ref to user>),
   generator: {
     output: "208/120V 4-wire 3-phase", //or "240/120V 3-wire single-phase"
     capacity: 2500,
