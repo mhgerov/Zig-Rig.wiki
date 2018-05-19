@@ -13,20 +13,20 @@
   name: "Scene 5 Film Shoot",
   user: Objectid(<ref to user>),
   generator: {
-    output: "208/120V 4-wire 3-phase", //or "240/120V 3-wire single-phase"
-    capacity: 2500,
+    capacity: 2500, //in watts, can be null
   },
   loads: [
     {
       name: "Overhead Lights",
-      current: 100,
-      voltage: 120,
-      connections: ["L1","N"]
+      current: 20,      //in amps
+      phase: "single",
+      connection: "L1",
+      type: "resistive",
     },{
-      name: "Trailer",
-      current: 50,
-      voltage: 208,
-      connections: ["L2","L3"]
+      name: "Industrial Fan",
+      current: 50,  //in amps
+      phase: "three",
+      type: "inductive",
     }
   ]
 }
@@ -36,8 +36,9 @@
 {
   _id: Objectid(AAAA),
   user: Objectid(<ref to user>),
-  name: "Kitchen Trailer",
-  voltage: 208,
-  current: 20,
+  name: "Industrial Fan",
+  current: 50,       //in amps
+  phase: "three",    //or "single"
+  type: "inductive", //or "resistive"
 }
 ```
