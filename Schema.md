@@ -26,11 +26,13 @@
       name: "Industrial Fan",
       current: 50,  //in amps
       phase: "three",
+      connection: null,
       type: "inductive",
     }
   ]
 }
 ```
+Loads can be three phase with null connection (in reality is connected to all 3). Or it is single phase where connection needs to be specified.
 ## Load Template
 ```javascript
 {
