@@ -1,17 +1,11 @@
 ## User
-```javascript
-{
-  _id: Objectid(AAAA),
-  username: "picklerick89",
-  password: "$A$23qo83hd8ghw9d83jd",
-} 
-```
+Stored in Auth0. Local Storage will contain user's unique Auth0_ID.
 ## Project
 ```javascript
 {
   _id: Objectid(AAAA),
   name: "Scene 5 Film Shoot",
-  user: Objectid(<ref to user>),
+  user: AUTH0_ID,
   generator: {
     capacity: 2500, //in watts, can be null
   },
@@ -37,7 +31,7 @@ Loads can be three phase with null connection (in reality is connected to all 3)
 ```javascript
 {
   _id: Objectid(AAAA),
-  user: Objectid(<ref to user>),
+  user: AUTH0_ID,
   name: "Industrial Fan",
   current: 50,       //in amps
   phase: "three",    //or "single"
